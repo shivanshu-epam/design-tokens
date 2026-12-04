@@ -184,7 +184,7 @@
       "$type": "color",
       "$value": {
         "kind": "value",
-        "value": "#fdf6fe"
+        "value": "#000000"
       },
       "$extensions": {
         "design-sync.figmaSourceType": "style"
@@ -194,7 +194,7 @@
       "$type": "color",
       "$value": {
         "kind": "value",
-        "value": "#f2ccfa"
+        "value": "#000000"
       },
       "$extensions": {
         "design-sync.figmaSourceType": "style"
@@ -204,7 +204,7 @@
       "$type": "color",
       "$value": {
         "kind": "value",
-        "value": "#e79df5"
+        "value": "#000000"
       },
       "$extensions": {
         "design-sync.figmaSourceType": "style"
@@ -3304,7 +3304,7 @@
       "$type": "color",
       "$value": {
         "kind": "value",
-        "value": "#fdf6fe"
+        "value": "#000000"
       },
       "$extensions": {
         "design-sync.figmaSourceType": "variable",
@@ -3364,7 +3364,7 @@
       "$type": "color",
       "$value": {
         "kind": "value",
-        "value": "#f2ccfa"
+        "value": "#000000"
       },
       "$extensions": {
         "design-sync.figmaSourceType": "variable",
@@ -3424,7 +3424,7 @@
       "$type": "color",
       "$value": {
         "kind": "value",
-        "value": "#e79df5"
+        "value": "#000000"
       },
       "$extensions": {
         "design-sync.figmaSourceType": "variable",
