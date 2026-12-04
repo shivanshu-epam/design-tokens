@@ -184,7 +184,7 @@
       "$type": "color",
       "$value": {
         "kind": "value",
-        "value": "#000000"
+        "value": "#FFFFFF"
       },
       "$extensions": {
         "design-sync.figmaSourceType": "style"
@@ -194,7 +194,7 @@
       "$type": "color",
       "$value": {
         "kind": "value",
-        "value": "#000000"
+        "value": "#FFFFFF"
       },
       "$extensions": {
         "design-sync.figmaSourceType": "style"
@@ -204,7 +204,7 @@
       "$type": "color",
       "$value": {
         "kind": "value",
-        "value": "#000000"
+        "value": "#FFFFFF"
       },
       "$extensions": {
         "design-sync.figmaSourceType": "style"
